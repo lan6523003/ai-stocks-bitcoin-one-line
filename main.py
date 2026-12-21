@@ -6,7 +6,7 @@ The entry text is fixed by design; keep LINE unchanged during revisions.
 import os
 
 # The one-liner (must stay <= 140 characters for the mini format).
-LINE = 'In one year AI stocks will sell you the shovel, Bitcoin will sell you the hole, and both will call it a revolution.'
+LINE = "In one year AI stocks will sell you the shovel, Bitcoin will sell you the hole, and both will call it a revolution."
 
 OUTPUT_PATH = "/output/entry.txt"
 
